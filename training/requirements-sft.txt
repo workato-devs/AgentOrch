@@ -1,7 +1,7 @@
 # SFT environment (Python 3.12, Linux x86_64, CUDA 13 wheels). These are the
 # versions the published checkpoints were trained with.
 torch==2.13.0
-transformers==5.15.0
+transformers==5.25.0
 peft==0.20.0
 trl==1.10.0
 accelerate==1.14.0
