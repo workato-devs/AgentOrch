@@ -11,7 +11,7 @@ vllm==0.27.1
 ray==2.58.0
 tensordict==0.10.0
 pandas==3.0.5
-pyarrow==25.0.1
+pyarrow==26.0.1
 numpy==2.3.5
 wandb==0.28.2
 # flash-attn 2.8.3.post1 built from source against torch 2.13 (see README)
