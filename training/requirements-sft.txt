@@ -10,6 +10,6 @@ safetensors==0.8.0
 tiktoken==0.13.0
 numpy==2.3.5
 pandas==3.0.5
-pyarrow==25.0.1
+pyarrow==26.0.1
 wandb==0.28.2
 # optional: flash-attn 2.8.3.post1 (Qwen runs); gemma-4 must use sdpa (head_dim > 256)
